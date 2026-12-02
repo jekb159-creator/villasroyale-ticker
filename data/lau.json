@@ -64,25 +64,25 @@
    "month": "June",
    "villa": "Diamante",
    "eur": 13810,
-   "read": "2026-12-01"
+   "read": "2026-12-02"
   },
   {
    "month": "September",
    "villa": "Silvermoon",
-   "eur": 11740,
-   "read": "2026-12-01"
+   "eur": 11750,
+   "read": "2026-12-02"
   },
   {
    "month": "June",
    "villa": "Trespalomas",
-   "eur": 10450,
-   "read": "2026-12-01"
+   "eur": 10400,
+   "read": "2026-12-02"
   },
   {
    "month": "September",
    "villa": "Trespalomas",
-   "eur": 10200,
-   "read": "2026-12-01"
+   "eur": 10160,
+   "read": "2026-12-02"
   }
  ]
 }
